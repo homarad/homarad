@@ -2,10 +2,9 @@
 
 MSc student in **Data Science, AI and Digital Business** in Berlin, coming from five years in data-driven product roles in fintech and marketplaces.
 
-- 🔬 **Thesis:** country bias in LLM-based KYC risk assessment, comparing open-source and commercial LLMs under different system-prompt policies
-- 🧑‍🔬 **Research assistant** on audit trails for agentic AI in KYC/CDD and AML for payment gateways in Europe
-- 🎯 **Looking for:** junior, internship or working student roles in data science, data analysis and AI
-
+- **Thesis:** country bias in LLM-based KYC risk assessment, comparing open-source and commercial LLMs under different system-prompt policies
+- **Research assistant** on audit trails for agentic AI in KYC/CDD and AML for payment gateways in Europe
+  
 ## Projects
 
 | Project | What it shows | Stack |
